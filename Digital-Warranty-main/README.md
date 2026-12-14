@@ -7,7 +7,7 @@ Siddharth
 Rishi
 Tejesh
 Vignesh
-Sanjith
+Sanjit
 🚀 Features
 User authentication (Signup/Login)
 Add, update, and delete products
